@@ -1,15 +1,14 @@
 # Hi there, I'm Nourah! 👋
 
-### 👩‍💻 About Me
-I am an **Information Technology** student at Imam Mohammad ibn Saud Islamic University, specialized in **Cybersecurity and Networking**. I am a passionate developer who loves building secure and efficient mobile and web applications.
+I am a dedicated **Information Technology Professional** with a deep interest in **Cybersecurity and Software Development**. I specialize in building secure, scalable applications and exploring the intricate world of networking and digital defense.
 
-- 🎓 Currently focused on graduating and mastering **Flutter** and **Cybersecurity**.
-- 🔐 I enjoy solving challenges on platforms like **FlagYard** and exploring vulnerability research.
-- 🚀 My goal is to contribute to innovative tech projects that make a difference.
-
+-  Passionate about **Cybersecurity**, vulnerability research, and ethical hacking.
+-  Skilled in **Mobile Development** using **Flutter** and **Dart**.
+-  Experienced in **Backend Development** with **PHP** and **MySQL**, focusing on clean architecture.
+-  Constant learner, always seeking to master new technologies and security protocols.
 ---
 
-### 🛠️ Tech Stack & Skills
+###  Tech Stack & Skills
 
 | Category | Skills |
 | :--- | :--- |
@@ -19,7 +18,7 @@ I am an **Information Technology** student at Imam Mohammad ibn Saud Islamic Uni
 
 ---
 
-### 📊 GitHub Stats
+###  GitHub Stats
 ![Nourah's GitHub stats](https://github-readme-stats.vercel.app/api?username=nourah-techs&show_icons=true&theme=radical)
 
 ---
