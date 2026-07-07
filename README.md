@@ -17,12 +17,20 @@ I'm an **Information Technology Student** passionate about building interactive 
       <br />Supabase
     </td>
     <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=firebase" width="40" height="40" alt="Firebase" />
+      <br />Firebase
+    </td>
+    <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=flutter" width="40" height="40" alt="Flutter" />
       <br />Flutter
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=dart" width="40" height="40" alt="Dart" />
       <br />Dart
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=java" width="40" height="40" alt="Java" />
+      <br />Java
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=tailwind" width="40" height="40" alt="Tailwind" />
