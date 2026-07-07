@@ -55,4 +55,4 @@ I'm an **Information Technology Student** passionate about building interactive 
 
 ### 📬 Connect with me
 
-💬 [LinkedIn](https://linkedin.com) | ✉️ [Email](mailto:your-email@example.com)
+💬 [LinkedIn](https:/nourahaz/linkedin.com) | ✉️ [Email](mailto:nourahaz08@gmail.com)
